@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AV Pickles | Tradition in Every Bite</title>
+<link rel="stylesheet" href="CSS/css/style.css">
+<!-- CDN 1: Font Awesome icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- CDN 2: Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Internal CSS demonstration -->
+<style>
+.lab-label { background:#fff0d9; color:#743b20; padding:10px; text-align:center; border-radius:8px; }
+</style>
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header id="top">
+<nav class="navbar">
+<a class="logo" href="#home">AV <span>Pickles</span></a>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li><li><a href="#about">Our Story</a></li>
+<li><a href="#products">Products</a></li><li><a href="#media">Media</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="nav-actions"><span id="cart-count">Cart (0)</span><button id="theme-button">Dark Mode</button></div>
+</nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+<div>
+<p class="eyebrow">HOMEMADE WITH LOVE</p>
+<h1>Tradition in <span>Every Bite</span></h1>
+<h2 id="greeting">Welcome to AV Pickles</h2>
+<p>Discover the traditional taste of homemade vegetarian and non-vegetarian pickles.</p>
+<a class="button" href="#products">Explore Our Pickles</a>
+<!-- Inline CSS demonstration -->
+<p style="color:#9a5529;font-weight:bold;margin-top:15px;">A little spice, a lot of tradition!</p>
+</div>
+<img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80" alt="Traditional Indian spices">
+</section>
+
+<p class="lab-label"><strong>Web Technologies Lab Task 2</strong> — Multimedia and JavaScript enhancements</p>
+
+<section id="about" class="section soft">
+<p class="eyebrow">OUR STORY</p><h2>About AV Pickles</h2>
+<p>AV Pickles began with a friendship and a shared love for homemade pickle. Our aim is to share authentic Andhra flavours with pickle lovers across Andhra Pradesh.</p>
+<div class="features">
+<article><i class="fa-solid fa-leaf"></i><h3>Homemade Taste</h3><p>Inspired by traditional recipes.</p></article>
+<article><i class="fa-solid fa-pepper-hot"></i><h3>Andhra Flavours</h3><p>A delicious mix of spice and tanginess.</p></article>
+<article><i class="fa-solid fa-truck"></i><h3>Delivery Enquiries</h3><p>Ask us about delivery availability.</p></article>
+</div>
+</section>
+
+<section id="products" class="section">
+<p class="eyebrow">OUR COLLECTION</p><h2>Our Pickles</h2>
+<p>Sample products and prices for this lab demonstration.</p>
+<div class="products">
+<article class="product"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80" alt="Mango pickle ingredients"><h3>Mango Pickle</h3><p>Classic spicy Andhra flavour.</p><p class="price">Sample price: ₹150</p><button class="add-button" data-product="Mango Pickle">Add to Enquiry</button></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=600&q=80" alt="Lemons"><h3>Lemon Pickle</h3><p>Tangy traditional favourite.</p><p class="price">Sample price: ₹140</p><button class="add-button" data-product="Lemon Pickle">Add to Enquiry</button></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Pickle ingredients"><h3>Gongura Pickle</h3><p>Popular Andhra-inspired variety.</p><p class="price">Sample price: ₹160</p><button class="add-button" data-product="Gongura Pickle">Add to Enquiry</button></article>
+</div>
+<p id="cart-message" class="result"></p>
+</section>
+
+<section id="media" class="section soft">
+<p class="eyebrow">FROM OUR KITCHEN</p><h2>AV Pickles Media Corner</h2>
+<div class="media-grid">
+<article class="media-card">
+<h3><i class="fa-solid fa-music"></i> Traditional Background Music</h3>
+<p>Play or pause the music whenever you like.</p>
+<audio id="backgroundMusic" controls loop>
+<source src="audio/av-pickles-theme.mp3" type="audio/mpeg">
+<source src="audio/av-pickles-theme.ogg" type="audio/ogg">
+Your browser does not support audio.
+</audio>
+<button id="music-button">Music On / Music Off</button>
+</article>
+<article class="media-card">
+<h3><i class="fa-solid fa-film"></i> Pickle Preparation Video</h3>
+<video controls width="100%" poster="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80">
+<source src="videos/pickle-making.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+<p class="small">Add a video named pickle-making.mp4 to the videos folder.</p>
+</article>
+</div>
+<article class="media-card youtube">
+<h3><i class="fa-brands fa-youtube"></i> Andhra Mango Pickle Recipe</h3>
+<p>A public recipe video for learning about traditional Avakaya preparation.</p>
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/65T7smTDPzI" title="Andhra mango pickle recipe in Telugu" loading="lazy" allowfullscreen></iframe></div>
+<p class="small">Video by Amma Chethi Vanta. <a href="https://www.youtube.com/watch?v=65T7smTDPzI" target="_blank" rel="noopener">Open original video</a>.</p>
+</article>
+</section>
+
+<section id="location" class="section">
+<p class="eyebrow">OUR LOCATION</p><h2>Find Us</h2>
+<p>Map showing the Nuzvid area in Andhra Pradesh for this project demonstration.</p>
+<div class="map-frame"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=80.82%2C16.75%2C80.90%2C16.82&layer=mapnik" title="Map showing Nuzvid in Andhra Pradesh" loading="lazy"></iframe></div>
+</section>
+
+<section id="contact" class="section soft">
+<p class="eyebrow">LET'S CONNECT</p><h2>Contact AV Pickles</h2>
+<p><i class="fa-solid fa-envelope"></i> avpickles@example.com</p>
+<p><i class="fa-brands fa-instagram"></i> Instagram: AV Pickles</p>
+<button id="welcome-button" class="button">Welcome Message</button>
+<!-- Inline JavaScript demonstration -->
+<button class="button secondary" onclick="alert('Thank you for visiting AV Pickles!')">Quick Thank You</button>
+<button id="name-button" class="button secondary">Personalise Your Visit</button>
+<p id="personal-message" class="result"></p>
+
+<form id="enquiry-form">
+<label for="customer-name">Your Name</label><input id="customer-name" type="text" placeholder="Enter your name">
+<label for="customer-email">Email Address</label><input id="customer-email" type="email" placeholder="Enter your email">
+<label for="customer-message">Your Enquiry</label><textarea id="customer-message" rows="4" placeholder="Write your enquiry"></textarea>
+<button class="button" type="submit">Submit Enquiry</button>
+<p id="form-result" class="result"></p>
+</form>
+</section>
+</main>
+
+<footer><h2>AV Pickles</h2><p>Tradition in Every Bite</p><p>Copyright &copy; <span id="current-year"></span> AV Pickles</p><a href="#top">Back to Top</a></footer>
+
+<!-- Internal JavaScript demonstration -->
+<script>
+function showLabMessage() {
+    document.getElementById("personal-message").textContent = "Thank you for visiting AV Pickles!";
+}
+</script>
+</body>
+</html>
